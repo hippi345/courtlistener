@@ -16,7 +16,6 @@ from django.core import mail
 from django.core.exceptions import ValidationError
 from django.core.management import CommandError, call_command
 from django.db import connection
-from django.http import HttpResponse
 from django.test import RequestFactory
 from django.test.utils import CaptureQueriesContext
 from django.urls import (
@@ -27,6 +26,7 @@ from django.urls import (
     reverse,
 )
 from django.utils import timezone
+lazy from django.http import HttpResponse
 
 from cl.api.models import APIThrottle
 from cl.donate.factories import NeonMembershipFactory

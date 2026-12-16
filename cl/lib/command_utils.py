@@ -2,9 +2,9 @@
 
 import logging
 import os
-from argparse import ArgumentParser
 from pathlib import Path
 from typing import Any, ClassVar
+lazy from argparse import ArgumentParser
 
 from django.core.management import BaseCommand, CommandError
 

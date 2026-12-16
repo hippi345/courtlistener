@@ -5,10 +5,10 @@ import time
 from typing import TypedDict
 
 from django.conf import settings
-from django.core.management import CommandParser
 from django.db.models import F, Window
 from django.db.models.functions import RowNumber
 from redis.exceptions import ConnectionError
+lazy from django.core.management import CommandParser
 
 from cl.corpus_importer.tasks import make_docket_by_iquery
 from cl.corpus_importer.utils import CycleChecker

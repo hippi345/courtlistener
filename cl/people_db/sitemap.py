@@ -1,9 +1,9 @@
 """Sitemap of people pages."""
 
-from datetime import datetime
+lazy from datetime import datetime
 
 from django.contrib import sitemaps
-from django.db.models import QuerySet
+lazy from django.db.models import QuerySet
 
 from cl.people_db.models import Person
 

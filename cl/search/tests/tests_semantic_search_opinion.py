@@ -9,12 +9,12 @@ from unittest.mock import MagicMock
 from asgiref.sync import async_to_sync
 from django.conf import settings
 from django.core.management import call_command
-from django.http import HttpResponse
 from django.test import override_settings
 from django.urls import reverse
 from elasticsearch.dsl import Document, MultiSearch
 from lxml import html as lhtml
 from waffle.testutils import override_flag
+lazy from django.http import HttpResponse
 
 from cl.lib.elasticsearch_utils import has_semantic_params
 from cl.lib.search_index_utils import index_documents_in_bulk
